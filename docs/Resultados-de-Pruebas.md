@@ -1,0 +1,21 @@
+
+# Resultados de Pruebas Automatizadas
+
+## Proyecto
+Banking QA Automation - Playwright
+
+## Módulo: Autenticación
+
+### AUTH-001 - Inicio de sesión con credenciales válidas
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Resultado esperado:** acceso exitoso al panel Overview.
+- **Resultado obtenido:** redirección correcta a Overview y visualización del encabezado.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 1,2 segundos.
+
+### Conclusión
+
+La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el inicio de sesión con credenciales válidas y el acceso al panel principal de la aplicación bancaria e-Bank.
