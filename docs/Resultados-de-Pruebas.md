@@ -57,3 +57,17 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 ### Conclusión
 
 La prueba automatizada NAV-001 finalizó satisfactoriamente. Se verificó que la aplicación bancaria e-Bank impide el acceso directo al panel Overview cuando no existe una sesión autenticada.
+### NAV-002 - Acceso a Login con sesión autenticada
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Precondición:** sesión autenticada correctamente.
+- **Resultado esperado:** redirección automática a Overview al intentar acceder a Login.
+- **Resultado obtenido:** la aplicación redirigió correctamente a Overview y mostró el encabezado correspondiente.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 882 ms.
+
+### Conclusión
+
+La prueba automatizada NAV-002 finalizó satisfactoriamente. Se verificó que la aplicación impide el acceso a Login cuando existe una sesión autenticada.
