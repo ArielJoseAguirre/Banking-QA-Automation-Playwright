@@ -24,3 +24,16 @@ test('AUTH-002 - Inicio de sesión con credenciales inválidas', async ({ page }
 
   await expect(page).toHaveURL(/login/);
 });
+
+test('AUTH-003 - Inicio de sesión con campos vacíos', async ({ page }) => {
+  const loginPage = new LoginPage(page);
+
+  await loginPage.abrir();
+  await loginPage.ingresar('', '');
+
+  await expect(loginPage.mensajeError).toHaveText(
+    'Invalid username or password.'
+  );
+
+  await expect(page).toHaveURL(/login/);
+});

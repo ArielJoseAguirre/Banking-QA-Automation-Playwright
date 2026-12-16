@@ -30,3 +30,14 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 - **Herramienta:** Playwright Test
 - **Navegador:** Chromium
 
+
+### AUTH-003 - Inicio de sesión con campos vacíos
+
+- **Estado:** PASS
+- **Usuario:** vacío
+- **Contraseña:** vacía
+- **Resultado esperado:** mostrar el mensaje "Invalid username or password." y permanecer en Login.
+- **Resultado obtenido:** mensaje de error visualizado correctamente y acceso a Overview bloqueado.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+
