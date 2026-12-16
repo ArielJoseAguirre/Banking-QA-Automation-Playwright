@@ -40,4 +40,20 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 - **Resultado obtenido:** mensaje de error visualizado correctamente y acceso a Overview bloqueado.
 - **Herramienta:** Playwright Test
 - **Navegador:** Chromium
+---
 
+## Módulo: Navegación
+
+### NAV-001 - Acceso a Overview sin autenticación
+
+- **Estado:** PASS
+- **Precondición:** usuario sin sesión autenticada.
+- **Resultado esperado:** redirección automática a Login al intentar acceder a Overview.
+- **Resultado obtenido:** la aplicación redirigió correctamente a Login y mostró el campo de usuario.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 902 ms.
+
+### Conclusión
+
+La prueba automatizada NAV-001 finalizó satisfactoriamente. Se verificó que la aplicación bancaria e-Bank impide el acceso directo al panel Overview cuando no existe una sesión autenticada.
