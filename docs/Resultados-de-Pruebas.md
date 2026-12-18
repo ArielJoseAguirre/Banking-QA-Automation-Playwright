@@ -139,3 +139,17 @@ La prueba automatizada ACC-002 finalizó satisfactoriamente. Se verificó que el
 ### Conclusión
 
 La prueba automatizada ACC-003 finalizó satisfactoriamente. Se verificó que el usuario puede modificar la cantidad de movimientos visualizados en el extracto bancario.
+### ACC-004 - Exportar extracto bancario a PDF
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Precondición:** usuario autenticado correctamente.
+- **Resultado esperado:** permitir descargar el extracto bancario en formato PDF.
+- **Resultado obtenido:** se ejecutó la exportación y Playwright detectó correctamente la descarga del archivo con el nombre esperado `statement-AAAA-MM-DD.pdf`.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 1,9 segundos.
+
+### Conclusión
+
+La prueba automatizada ACC-004 finalizó satisfactoriamente. Se verificó que el usuario autenticado puede exportar su extracto bancario en formato PDF.

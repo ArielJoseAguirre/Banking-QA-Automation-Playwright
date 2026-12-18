@@ -14,6 +14,8 @@ export class AccountPage {
   readonly tablaMovimientos: Locator;
   readonly filasMovimientos: Locator;
   readonly selectorCantidad: Locator;
+  // Exportación de movimientos
+readonly botonExportarPdf: Locator;
 
   constructor(page: Page) {
     this.page = page;
@@ -26,6 +28,7 @@ export class AccountPage {
     this.tablaMovimientos = page.getByTestId('statement-table');
     this.filasMovimientos = page.getByTestId('transaction-row');
     this.selectorCantidad = page.getByTestId('statement-limit');
+    this.botonExportarPdf = page.getByTestId('export-pdf');
   }
 
   async abrir() {
@@ -34,6 +37,9 @@ export class AccountPage {
   }
   async cambiarCantidad(cantidad: string) {
   await this.selectorCantidad.selectOption(cantidad);
+}
+async exportarPdf() {
+        await this.botonExportarPdf.click();
 }
 }
 
