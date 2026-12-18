@@ -153,3 +153,12 @@ La prueba automatizada ACC-003 finalizó satisfactoriamente. Se verificó que el
 ### Conclusión
 
 La prueba automatizada ACC-004 finalizó satisfactoriamente. Se verificó que el usuario autenticado puede exportar su extracto bancario en formato PDF.
+
+### ACC-005 - Exportar extracto bancario a Excel
+
+- **Estado:** PASS
+- **Resultado esperado:** descarga exitosa del extracto bancario en formato Excel (.xlsx).
+- **Resultado obtenido:** Playwright detectó la descarga correctamente y verificó que el nombre del archivo respetara el formato `statement-AAAA-MM-DD.xlsx`.
+- **Herramienta:** Playwright Test
+- **Tiempo de ejecución:** 1,3 segundos.
+- **Observaciones:** se verificó la descarga y el nombre del archivo. No se validó el contenido interno del Excel.

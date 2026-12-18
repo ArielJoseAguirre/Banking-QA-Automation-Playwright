@@ -16,6 +16,7 @@ export class AccountPage {
   readonly selectorCantidad: Locator;
   // Exportación de movimientos
 readonly botonExportarPdf: Locator;
+readonly botonExportarExcel: Locator;
 
   constructor(page: Page) {
     this.page = page;
@@ -29,6 +30,7 @@ readonly botonExportarPdf: Locator;
     this.filasMovimientos = page.getByTestId('transaction-row');
     this.selectorCantidad = page.getByTestId('statement-limit');
     this.botonExportarPdf = page.getByTestId('export-pdf');
+    this.botonExportarExcel = page.getByTestId('export-excel');
   }
 
   async abrir() {
@@ -40,6 +42,9 @@ readonly botonExportarPdf: Locator;
 }
 async exportarPdf() {
         await this.botonExportarPdf.click();
+}
+async exportarExcel() {
+  await this.botonExportarExcel.click();
 }
 }
 
