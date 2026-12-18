@@ -1,4 +1,3 @@
-
 # Resultados de Pruebas Automatizadas
 
 ## Proyecto
@@ -30,7 +29,6 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 - **Herramienta:** Playwright Test
 - **Navegador:** Chromium
 
-
 ### AUTH-003 - Inicio de sesión con campos vacíos
 
 - **Estado:** PASS
@@ -40,6 +38,7 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 - **Resultado obtenido:** mensaje de error visualizado correctamente y acceso a Overview bloqueado.
 - **Herramienta:** Playwright Test
 - **Navegador:** Chromium
+
 ---
 
 ## Módulo: Navegación
@@ -57,6 +56,7 @@ La prueba automatizada AUTH-001 finalizó satisfactoriamente. Se verificó el in
 ### Conclusión
 
 La prueba automatizada NAV-001 finalizó satisfactoriamente. Se verificó que la aplicación bancaria e-Bank impide el acceso directo al panel Overview cuando no existe una sesión autenticada.
+
 ### NAV-002 - Acceso a Login con sesión autenticada
 
 - **Estado:** PASS
@@ -71,3 +71,23 @@ La prueba automatizada NAV-001 finalizó satisfactoriamente. Se verificó que la
 ### Conclusión
 
 La prueba automatizada NAV-002 finalizó satisfactoriamente. Se verificó que la aplicación impide el acceso a Login cuando existe una sesión autenticada.
+
+---
+
+## Módulo: Pagos
+
+### PAY-001 - Realizar un pago válido
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Destinatario:** jose
+- **Importe:** €50.00
+- **Resultado esperado:** completar el formulario de pago, verificar el resumen, confirmar la operación, introducir el código SMS de demostración y visualizar la confirmación del pago.
+- **Resultado obtenido:** el pago fue completado y firmado correctamente. La aplicación mostró el mensaje de confirmación y los datos del destinatario y del importe.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 2,7 segundos.
+
+### Conclusión
+
+La prueba automatizada PAY-001 finalizó satisfactoriamente. Se verificó el flujo completo de realización y firma de un pago válido, incluyendo la validación de los datos ingresados, la revisión del resumen y la confirmación final de la operación.
