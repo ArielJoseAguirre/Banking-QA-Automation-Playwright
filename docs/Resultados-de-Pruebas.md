@@ -162,3 +162,17 @@ La prueba automatizada ACC-004 finalizó satisfactoriamente. Se verificó que el
 - **Herramienta:** Playwright Test
 - **Tiempo de ejecución:** 1,3 segundos.
 - **Observaciones:** se verificó la descarga y el nombre del archivo. No se validó el contenido interno del Excel.
+
+### ACC-006 - Validar contenido del extracto bancario Excel
+
+- **Estado:** PASS
+- **Resultado esperado:** verificar la estructura y los datos del archivo Excel exportado.
+- **Resultado obtenido:** se verificó la existencia de las hojas Statement y Meta, los encabezados de movimientos, la presencia de movimientos bancarios, el titular Demo User y el IBAN completo.
+- **Herramienta:** Playwright Test
+- **Tiempo de ejecución:** 1,2 segundos.
+- **Observaciones:** se inspeccionó directamente el contenido XML interno del archivo XLSX, sin incorporar dependencias externas.
+**Conclusión:**
+
+La prueba ACC-006 finalizó satisfactoriamente. Se comprobó que la aplicación genera un archivo Excel válido en cuanto a su estructura y contenido, incluyendo las hojas de movimientos bancarios y metadatos de la cuenta. También se verificó la presencia de movimientos, los encabezados correspondientes, el titular y el IBAN.
+
+La automatización permite detectar posibles errores en la generación del extracto, más allá de comprobar únicamente que el archivo se descargue correctamente.
