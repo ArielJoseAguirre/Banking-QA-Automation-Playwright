@@ -91,3 +91,51 @@ La prueba automatizada NAV-002 finalizó satisfactoriamente. Se verificó que la
 ### Conclusión
 
 La prueba automatizada PAY-001 finalizó satisfactoriamente. Se verificó el flujo completo de realización y firma de un pago válido, incluyendo la validación de los datos ingresados, la revisión del resumen y la confirmación final de la operación.
+
+---
+
+## Módulo: Cuentas
+
+### ACC-001 - Consultar información de la cuenta
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Precondición:** usuario autenticado correctamente.
+- **Resultado esperado:** visualizar el IBAN y el saldo actual de la cuenta en la pantalla Overview.
+- **Resultado obtenido:** se visualizaron correctamente la pantalla Overview, el IBAN y el saldo actual de la cuenta.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 1,8 segundos.
+
+### Conclusión
+
+La prueba automatizada ACC-001 finalizó satisfactoriamente. Se verificó que un usuario autenticado puede consultar la información principal de su cuenta bancaria, incluyendo el IBAN y el saldo disponible.
+
+### ACC-002 - Consultar movimientos bancarios
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Precondición:** usuario autenticado correctamente.
+- **Resultado esperado:** visualizar la tabla de movimientos bancarios con registros que incluyan fecha, beneficiario, categoría e importe.
+- **Resultado obtenido:** la tabla se visualizó correctamente con 10 movimientos iniciales. Se verificó la estructura de cuatro columnas y el primer movimiento correspondiente al salario de Acme Corp.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 1,8 segundos.
+
+### Conclusión
+
+La prueba automatizada ACC-002 finalizó satisfactoriamente. Se verificó que el usuario autenticado puede consultar los movimientos bancarios de su cuenta y visualizar correctamente la información de cada registro.
+### ACC-003 - Cambiar la cantidad de movimientos visualizados
+
+- **Estado:** PASS
+- **Usuario:** demo
+- **Precondición:** usuario autenticado correctamente.
+- **Resultado esperado:** permitir modificar la cantidad de movimientos mostrados en el extracto bancario.
+- **Resultado obtenido:** se modificó el límite de 10 a 5 movimientos y la tabla se actualizó correctamente, mostrando exactamente 5 registros.
+- **Herramienta:** Playwright Test
+- **Navegador:** Chromium
+- **Tiempo de ejecución:** 1,8 segundos.
+
+### Conclusión
+
+La prueba automatizada ACC-003 finalizó satisfactoriamente. Se verificó que el usuario puede modificar la cantidad de movimientos visualizados en el extracto bancario.
